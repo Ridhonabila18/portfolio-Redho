@@ -1,0 +1,188 @@
+body{
+    background:#6d0e0eac;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* Header */
+.header{
+    background:linear-gradient(135deg,#ffffff,#5987f1);
+    color:rgba(0, 0, 0, 0.977);
+    box-shadow:0 5px 15px rgb(230, 224, 224);
+}
+
+/* Profil */
+.profil{
+    background:#ffffff;
+    border-radius:0 0 20px 20px;
+    box-shadow:0 8px 25px rgb(255, 255, 255);
+    size: 1000px;
+    background-color: #5a8dfc;
+}
+
+.nama_saya{
+    font-family: 'Playfair Display', serif;
+    font-size:60px;
+    font-weight:700;
+    color:#000000e6;
+    letter-spacing:1px;
+}
+/* Foto */
+.foto{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:6px solid #ffffff;
+    transition:.4s;
+}
+
+.foto:hover{
+    transform:scale(1.08);
+}
+
+/* Area Skill */
+.skill-area{
+    margin-top:40px;
+    background:#5b97fe;
+    padding:30px;
+    border-radius:20px;
+}
+
+/* Card */
+.card{
+    border:none;
+    border-radius:15px;
+    transition:.35s;
+    box-shadow:0 5px 15px rgba(255,192,203,.25);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0, 0, 0, 0.795);
+}
+
+/* Progress */
+.progress{
+    height:12px;
+    border-radius:20px;
+    background:#ff3838;
+}
+
+.progress-bar{
+    border-radius:20px;
+}
+
+/* Warna Progress */
+
+.bg-danger{
+    background:#5ca5e9!important;
+}
+
+.bg-primary{
+    background:#5b93fb!important;
+}
+
+.bg-warning{
+    background:#5c8fed!important;
+}
+
+.bg-success{
+    background:#5b9aff!important;
+}
+
+/* Project */
+
+.project img{
+    height:180px;
+    object-fit:cover;
+    border-radius:15px 15px 0 0;
+}
+
+/* Tombol */
+
+.btn-primary{
+    background:#5182d6;
+    border:none;
+    border-radius:30px;
+    padding:8px 20px;
+}
+
+.btn-primary:hover{
+    background:#000000;
+}
+
+/* Judul */
+
+h2,h3{
+    color:#f3f3f3;
+    font-weight:bold;
+}
+
+/* Icon */
+
+i{
+    color:#000000;
+}
+
+/* Card Body */
+
+.card-body h6{
+    color:#000000;
+}
+
+/* Paragraf */
+
+p{
+    color:#555;
+}
+/* ================= CONTACT ================= */
+
+.contact-section{
+    margin-top:70px;
+    margin-bottom:50px;
+    text-align:center;
+}
+
+.contact-card{
+    max-width:600px;
+    margin:auto;
+    background:#c9c9c9;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.contact-item{
+    padding:20px;
+    margin-bottom:20px;
+    background:#1500ff;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.contact-item:last-child{
+    margin-bottom:0;
+}
+
+.contact-item:hover{
+    transform:translateY(-5px);
+    background:#000000;
+}
+
+.contact-item i{
+    font-size:40px;
+    color:#fcfcfc;
+    margin-bottom:10px;
+}
+
+.contact-item h5{
+    font-family:'Poppins',sans-serif;
+    color:#ecff42;
+    font-weight:700;
+    margin-bottom:5px;
+}
+
+.contact-item p{
+    margin:0;
+    color:#9aee89;
+    font-size:17px;
+}
